@@ -32,3 +32,5 @@ Open `index.html` in a text editor and search for `TEXT CONFIGURATION`. Every wo
 7HA, DLN, and the other product names are trademarks of their owners. Geometry, fuel splits, dynamics amplitudes and spread signatures are schematic teaching patterns, not unit data. This page is not an OEM drawing, a procedure, a tuning guide, or a control specification.
 
 The 3D view uses [Three.js](https://github.com/mrdoob/three.js) r170, included in the file under the MIT license.
+
+This project is released under the MIT License. See [LICENSE](LICENSE). Notices for the bundled Three.js build and the embedded fonts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
