@@ -2,7 +2,7 @@
 
 Independent teaching model of the 7HA.02 combustion system: the DLN 2.6+ head end and its four gas circuits, axial fuel staging, ignition and monitoring, and a failure-mode library that shows what each problem does to dynamics, exhaust spread and emissions.
 
-**[Open the model](https://2111gt.github.io/7ha02-combustion-model/)**
+**[Open the model](https://pfn2111.github.io/7ha02-combustion-model/)**
 
 The model is `index.html`. It is one file. Double-click it, or open the link above. It does not need a server or an internet connection: three.js and the fonts are embedded, and only the links in the Sources list point outside. It also runs inside a Confluence Data Center or Server **HTML** macro, if your administrator has that macro enabled.
 
